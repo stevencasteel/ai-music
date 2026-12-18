@@ -1,0 +1,53 @@
+Use my signed-in Chrome browser and Google AI Studio's Lyria 4 to make a
+fingerstyle acoustic guitar arrangement of each source in Perfect Loop Audio.
+The goal is a clear, recognizable lead melody that we can extract later with
+the MIDImancy repo and tools. Leave MIDI extraction for a later session.
+
+Local repo
+~/Desktop/Steven Casteel/repos/ai-music
+
+Use this exact prompt for every track
+give me a fingerstyle acoustic guitar version of this track
+
+Start with the existing work
+- 001_01 Dúath Maethor has several experiments in Lyria Tests. Check the
+  short "(Lyria 4)" fingerstyle take against the Opus. If it covers the
+  melody clearly, copy it to the output path below. Otherwise generate once
+  from the Opus. Keep all experiments and Reference Audio intact.
+- 001_02 Falas Îdh was rejected for vocals. Record it as blocked and skip.
+- 001_03 Beleth Mîl is complete. Its download was Acoustic Reflection.mp3.
+  Keep the existing file in Fingerstyle Guitar.
+
+Run three subagents
+Assign docs/worker-1.tsv, docs/worker-2.tsv and docs/worker-3.tsv to one
+subagent each. Each list contains source filenames and an initial status.
+Only worker 1 handles the Dúath check. Each worker owns its list and a
+separate Chrome tab. Verify the tab and source before every submission.
+If Chrome shares focus or the download destination, serialize those steps
+through the parent so uploads and downloads cannot get mixed up. If only
+the parent has browser access, have workers prepare and verify jobs and
+the parent operate Chrome. Respect service limits. Pause on quota, billing
+or sign-in issues and report the last saved job. Do not purchase credits.
+
+For every pending row
+1. Check for an existing verified output first. Start a fresh generation
+   with only the named Opus attached and the exact prompt above. Keep
+   both Tess Menel versions distinct, including the " - old" suffix.
+2. Download the result at its original quality. Match it to the correct
+   tab and generation. Wait for completion and leave unrelated downloads
+   alone. Save to the repo using this pattern with the actual extension
+   Fingerstyle Guitar/<full source stem> - Fingerstyle Acoustic Guitar.mp3
+   Example
+   Fingerstyle Guitar/001_04 - Golodhram Sereg - Fingerstyle Acoustic Guitar.mp3
+   Never overwrite a take. Preserve the source number, accents and spelling.
+3. Verify the file decodes, has audible music and matches the intended
+   source. Listen for a clear lead melody against the original where
+   possible. Mark unconfirmed musical matches for review. Record vocal
+   refusals as blocked and continue without trying to bypass the filter.
+4. Update your TSV after each job with status, relative output path and
+   any notes. Resume from saved progress. Keep separate copies of any
+   ambiguous downloads until identified. Workers should not commit or push.
+
+Parent should reconcile all 191 rows with files on disk, check for duplicate
+outputs or missing titles and report completed, blocked, review and pending
+counts with filenames for exceptions. Leave results local for my review.
