@@ -18,7 +18,7 @@ source	status	output	notes
 0017 - 0h02m59s - Gwest Istas.opus	pending		
 0018 - 0h03m22s - [jungle drum n bass] 9.1.opus	review	Jazz Fusion/0018 - 0h03m22s - [jungle drum n bass] 9.1 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Samba Fusion', 18s wav; decodes, mean -15.9 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0019 - 0h03m40s - Celestial Patterns - sample part half way in.opus	blocked		Flow Music refused upload (jazz fusion run): This track appears to contain minor vocals and cannot be uploaded.
-0020 - 0h04m01s - [liquid drum and bass] 5 35_ nice bit.opus	pending		
+0020 - 0h04m01s - [liquid drum and bass] 5 35_ nice bit.opus	review	Jazz Fusion/0020 - 0h04m01s - [liquid drum and bass] 5 35_ nice bit - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Cyber Fusion', 18s wav; decodes, mean -15.3 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0021 - 0h04m19s - Whispers of the Wilderness.opus	pending		
 0022 - 0h04m39s - EDM harp melody ambient.opus	pending		
 0023 - 0h04m44s - [vaporwave, slushwave, j-rock, j-pop, jpop-j-pop, anime, japanese, asian rock, kayōkyoku, idol kayō, neo-psychedelia, ma.opus	pending		
@@ -116,10 +116,10 @@ source	status	output	notes
 0115 - 0h34m49s - Harmony of Serenity.opus	pending		
 0116 - 0h35m11s - Awakening the Serpent.opus	pending		
 0117 - 0h35m32s - Ethereal Horizons 2 copy.opus	pending		
-0118 - 0h35m48s - Ethereal Journey (15).opus	review	Jazz Fusion/0118 - 0h35m48s - Ethereal Journey (15) - Jazz Fusion.wav	Flow Music Jazz Fusion take 'Fusion Odyssey', 154s wav; decodes, mean -15.3 dB, silent gaps>2s: 1; melody match not confirmed by ear
+0118 - 0h35m48s - Ethereal Journey (15).opus	rejected		take deleted by Steven after review 2026-12-18
 0119 - 0h36m02s - Awakening Bliss.opus	review	Jazz Fusion/0119 - 0h36m02s - Awakening Bliss - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Electric Fusion', 11s wav; decodes, mean -15.5 dB, silent gaps>2s: 0; melody match not confirmed by ear
-0120 - 0h36m14s - Echoes of Reality.opus	pending		
-0121 - 0h36m28s - Beyond the Remnants - TAO.opus	pending		
+0120 - 0h36m14s - Echoes of Reality.opus	review	Jazz Fusion/0120 - 0h36m14s - Echoes of Reality - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Electric Fusion', 14s wav; decodes, mean -15.2 dB, silent gaps>2s: 0; melody match not confirmed by ear
+0121 - 0h36m28s - Beyond the Remnants - TAO.opus	review	Jazz Fusion/0121 - 0h36m28s - Beyond the Remnants - TAO - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Electric Fusion', 14s wav; decodes, mean -15.9 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0122 - 0h36m42s - Ethereal Echoes (5).opus	pending		
 0123 - 0h36m59s - Electric Revelry.opus	pending		
 0124 - 0h37m14s - Unraveling the Essence.opus	pending		
@@ -218,8 +218,8 @@ source	status	output	notes
 0217 - 1h07m22s - [ambient electronic] 3.opus	pending		
 0218 - 1h08m02s - [spectralism] 2.opus	review	Jazz Fusion/0218 - 1h08m02s - [spectralism] 2 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Urban Odyssey', 52s wav; decodes, mean -14.9 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0219 - 1h08m49s - Moonlight Love.opus	review	Jazz Fusion/0219 - 1h08m49s - Moonlight Love - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Untitled', 43s wav; decodes, mean -16.0 dB, silent gaps>2s: 0; melody match not confirmed by ear
-0220 - 1h09m30s - Whispers of the Past.opus	pending		
-0221 - 1h10m23s - [electroacoustic, musique concrète, dark ambient, vaporwave, plunderphonics, microhouse, technical death metal, speedcor.opus	pending		
+0220 - 1h09m30s - Whispers of the Past.opus	review	Jazz Fusion/0220 - 1h09m30s - Whispers of the Past - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Untitled', 53s wav; decodes, mean -15.7 dB, silent gaps>2s: 0; melody match not confirmed by ear
+0221 - 1h10m23s - [electroacoustic, musique concrète, dark ambient, vaporwave, plunderphonics, microhouse, technical death metal, speedcor.opus	review	Jazz Fusion/0221 - 1h10m23s - [electroacoustic, musique concrète, dark ambient, vaporwave, plunderphonics, microhouse, technical death metal, speedcor - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Fusion Drift', 86s wav; decodes, mean -15.6 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0222 - 1h11m43s - [electroacoustic, industrial & noise, musique concrète, post-industrial, speedcore, technical death metal, vaporwave, ne.opus	pending		
 0223 - 1h13m01s - [electroacoustic, industrial & noise, musique concrète, post-industrial, speedcore, technical death metal, vaporwave, ne.opus	pending		
 0224 - 1h14m24s - [j-pop, folktronica, progressive canadian post-hardcore, shimmer pop, guitar virtuoso, choir, future bass, math pop] 6.opus	pending		
@@ -318,8 +318,8 @@ source	status	output	notes
 0317 - 1h43m29s - [kayōkyoku] Eternal Melody.opus	pending		
 0318 - 1h43m42s - [gregorian chant] 1.opus	review	Jazz Fusion/0318 - 1h43m42s - [gregorian chant] 1 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Untitled', 27s wav; decodes, mean -15.8 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0319 - 1h44m03s - [russian folk music] 12.opus	blocked		Flow Music refused upload (jazz fusion run): This track's lyrics may contain copyrighted content and cannot be uploaded.
-0320 - 1h44m23s - Echoes of the Divine.opus	pending		
-0321 - 1h44m43s - Whispers of Tradition (1).opus	pending		
+0320 - 1h44m23s - Echoes of the Divine.opus	review	Jazz Fusion/0320 - 1h44m23s - Echoes of the Divine - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Celestial Fusion', 26s wav; decodes, mean -16.5 dB, silent gaps>2s: 0; melody match not confirmed by ear
+0321 - 1h44m43s - Whispers of Tradition (1).opus	rejected		take deleted by Steven after review 2026-12-18
 0322 - 1h45m07s - Joy in the Canopy - polyphonic chant.opus	pending		
 0323 - 1h45m34s - [choral symphony] 1.opus	pending		
 0324 - 1h46m08s - [ambient electronic] 1 clip at 2nd time.opus	pending		
@@ -417,9 +417,9 @@ source	status	output	notes
 0416 - 2h23m01s - Dreams of Neon (1).1.opus	pending		
 0417 - 2h23m09s - Ethereal Frequencies.1.opus	pending		
 0418 - 2h23m17s - [liquid drum and bass] 9 first couple seconds intro maybe 55 seconds too.1.opus	review	Jazz Fusion/0418 - 2h23m17s - [liquid drum and bass] 9 first couple seconds intro maybe 55 seconds too.1 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Astral Fusion', 8s wav; decodes, mean -15.5 dB, silent gaps>2s: 0; melody match not confirmed by ear
-0419 - 2h23m25s - [french pop, french house, french hip hop, french electro] 5.1.opus	review	Jazz Fusion/0419 - 2h23m25s - [french pop, french house, french hip hop, french electro] 5.1 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Neon Fusion', 22s wav; decodes, mean -15.6 dB, silent gaps>2s: 0; melody match not confirmed by ear
-0420 - 2h23m33s - [synth-pop] 5.1.opus	pending		
-0421 - 2h23m43s - Eternal Abyss.1.opus	pending		
+0419 - 2h23m25s - [french pop, french house, french hip hop, french electro] 5.1.opus	rejected		take deleted by Steven after review 2026-12-18
+0420 - 2h23m33s - [synth-pop] 5.1.opus	review	Jazz Fusion/0420 - 2h23m33s - [synth-pop] 5.1 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Fusion Flight', 222s wav; decodes, mean -15.6 dB, silent gaps>2s: 1; melody match not confirmed by ear
+0421 - 2h23m43s - Eternal Abyss.1.opus	blocked		Flow Music refused upload (jazz fusion run): This track appears to contain minor vocals and cannot be uploaded.
 0422 - 2h23m53s - dark synthwave.1.opus	pending		
 0423 - 2h24m05s - Dreams of Neon.1.opus	pending		
 0424 - 2h24m16s - great rising snippet open ended.1.opus	pending		
@@ -518,8 +518,8 @@ source	status	output	notes
 0517 - 2h45m35s - Neon Dreams copy.opus	pending		
 0518 - 2h45m56s - Eternal Reverie copy.opus	review	Jazz Fusion/0518 - 2h45m56s - Eternal Reverie copy - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Autumn Drift', 23s wav; decodes, mean -15.7 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0519 - 2h46m19s - EDM build up to drop.opus	blocked		Flow Music refused upload (jazz fusion run): This track appears to contain minor vocals and cannot be uploaded.
-0520 - 2h46m46s - heavy pop EDM.opus	pending		
-0521 - 2h47m11s - Evening in Paris.opus	pending		
+0520 - 2h46m46s - heavy pop EDM.opus	review	Jazz Fusion/0520 - 2h46m46s - heavy pop EDM - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Neon Fusion', 24s wav; decodes, mean -15.6 dB, silent gaps>2s: 0; melody match not confirmed by ear
+0521 - 2h47m11s - Evening in Paris.opus	blocked		Flow Music refused upload (jazz fusion run): This track's lyrics may contain copyrighted content and cannot be uploaded.
 0522 - 2h47m35s - EDM Pre-Chorus two Drop 2.opus	pending		
 0523 - 2h47m57s - cute vibrant rich pop snippet BUNDEE.opus	pending		
 0524 - 2h48m21s - sassy glam something.opus	pending		
@@ -618,8 +618,8 @@ source	status	output	notes
 0617 - 3h18m51s - short clean chords.opus	pending		
 0618 - 3h18m58s - math rock shorter not sure if will work.opus	review	Jazz Fusion/0618 - 3h18m58s - math rock shorter not sure if will work - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Fusion Shift', 190s wav; decodes, mean -15.9 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0619 - 3h19m04s - Ethereal Horizons (2).1.opus	review	Jazz Fusion/0619 - 3h19m04s - Ethereal Horizons (2).1 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Neon Fusion', 20s wav; decodes, mean -15.6 dB, silent gaps>2s: 0; melody match not confirmed by ear
-0620 - 3h19m11s - rock, alternative rock, post-punk, new wave,neo-psychedelia,jangle pop, indie rock, melodic hardcore, french pop, edm, s.opus	pending		
-0621 - 3h19m18s - crazy guitar short outro.opus	pending		
+0620 - 3h19m11s - rock, alternative rock, post-punk, new wave,neo-psychedelia,jangle pop, indie rock, melodic hardcore, french pop, edm, s.opus	review	Jazz Fusion/0620 - 3h19m11s - rock, alternative rock, post-punk, new wave,neo-psychedelia,jangle pop, indie rock, melodic hardcore, french pop, edm, s - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Neon Fusion', 75s wav; decodes, mean -15.5 dB, silent gaps>2s: 0; melody match not confirmed by ear
+0621 - 3h19m18s - crazy guitar short outro.opus	review	Jazz Fusion/0621 - 3h19m18s - crazy guitar short outro - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Fusion Flight', 165s wav; decodes, mean -16.2 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0622 - 3h19m24s - could turn into hardcore post rock melody.opus	pending		
 0623 - 3h19m32s - Echoes of the Shore (1).opus	pending		
 0624 - 3h19m41s - math rock something can be done with it.opus	pending		
@@ -718,8 +718,8 @@ source	status	output	notes
 0717 - 3h33m05s - great peak of chorus snippet anime jrock.opus	pending		
 0718 - 3h33m16s - [aor classic rock] 6.opus	review	Jazz Fusion/0718 - 3h33m16s - [aor classic rock] 6 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Electric Fusion', 17s wav; decodes, mean -15.3 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0719 - 3h33m27s - Fairë Cálë - ending note is out of key.opus	blocked		Flow Music refused upload (jazz fusion run): This track appears to contain minor vocals and cannot be uploaded.
-0720 - 3h33m37s - great anime math rock intro.opus	pending		
-0721 - 3h33m47s - crunchier rock 8 second section.opus	pending		
+0720 - 3h33m37s - great anime math rock intro.opus	review	Jazz Fusion/0720 - 3h33m37s - great anime math rock intro - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Jazz Fusion Rework', 15s wav; decodes, mean -15.9 dB, silent gaps>2s: 0; melody match not confirmed by ear
+0721 - 3h33m47s - crunchier rock 8 second section.opus	review	Jazz Fusion/0721 - 3h33m47s - crunchier rock 8 second section - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Fusion Chug', 22s wav; decodes, mean -14.9 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0722 - 3h33m55s - not feeling chords but they are interesting.opus	pending		
 0723 - 3h34m07s - barebones intro light drums riff.opus	pending		
 0724 - 3h34m15s - Thôl Nin.opus	pending		
@@ -815,11 +815,11 @@ source	status	output	notes
 0814 - 3h52m36s - [j-pop, j-rock, british invasion, british psychedelia, 1950s, 1960s, surf rock] [PS 70_] [LS 20_] [L] 7.opus	pending		
 0815 - 3h52m56s - [math rock, technical, complex, rhythmic, energetic, progressive metal, jazz fusion, electronic, uncommon time signature.opus	pending		
 0816 - 3h53m12s - Whispers of the Past 2.opus	pending		
-0817 - 3h53m31s - math rock clean jazzy many parts 4.opus	review	Jazz Fusion/0817 - 3h53m31s - math rock clean jazzy many parts 4 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Neon Drift', 130s wav; decodes, mean -16.0 dB, silent gaps>2s: 1; melody match not confirmed by ear
+0817 - 3h53m31s - math rock clean jazzy many parts 4.opus	rejected		take deleted by Steven after review 2026-12-18
 0818 - 3h53m42s - Vibrant Revival.opus	review	Jazz Fusion/0818 - 3h53m42s - Vibrant Revival - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Jazz Fusion', 31s wav; decodes, mean -15.1 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0819 - 3h54m04s - math rock clean jazzy many parts 2.opus	review	Jazz Fusion/0819 - 3h54m04s - math rock clean jazzy many parts 2 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Neo-Tokyo Fusion', 138s wav; decodes, mean -15.9 dB, silent gaps>2s: 1; melody match not confirmed by ear
-0820 - 3h54m15s - [vaporwave, slushwave, j-rock, j-pop, jpop-j-pop, anime, japanese, asian rock, kayōkyoku, idol kayō, neo-psychedelia, ma.opus	pending		
-0821 - 3h54m30s - amazing math rock breakdown.opus	pending		
+0820 - 3h54m15s - [vaporwave, slushwave, j-rock, j-pop, jpop-j-pop, anime, japanese, asian rock, kayōkyoku, idol kayō, neo-psychedelia, ma.opus	review	Jazz Fusion/0820 - 3h54m15s - [vaporwave, slushwave, j-rock, j-pop, jpop-j-pop, anime, japanese, asian rock, kayōkyoku, idol kayō, neo-psychedelia, ma - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Fusion Pulse', 17s wav; decodes, mean -16.8 dB, silent gaps>2s: 0; melody match not confirmed by ear
+0821 - 3h54m30s - amazing math rock breakdown.opus	review	Jazz Fusion/0821 - 3h54m30s - amazing math rock breakdown - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Fusion Flight', 42s wav; decodes, mean -15.5 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0822 - 3h55m13s - [vaporwave, slushwave, j-rock, j-pop, jpop-j-pop, anime, japanese, asian rock, kayōkyoku, idol kayō, neo-psychedelia, ma.opus	pending		
 0823 - 3h55m26s - amazing math rock breakdown 2.opus	pending		
 0824 - 3h55m55s - Vibrant Euphoria.opus	pending		
@@ -918,7 +918,7 @@ source	status	output	notes
 0917 - 4h29m00s - [slam death metal] 1.opus	review	Jazz Fusion/0917 - 4h29m00s - [slam death metal] 1 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Neon Fusion', 14s wav; decodes, mean -15.6 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0918 - 4h29m13s - [shoegaze, psychedelic rock - indie rock - shoegaze, dream pop, neo-psychedelia, ethereal, ambient pop, math pop, j-pop,.opus	review	Jazz Fusion/0918 - 4h29m13s - [shoegaze, psychedelic rock - indie rock - shoegaze, dream pop, neo-psychedelia, ethereal, ambient pop, math pop, j-pop, - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Modern Odyssey', 13s wav; decodes, mean -15.1 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0919 - 4h29m27s - [shoegaze, psychedelic rock - indie rock - shoegaze, dream pop, neo-psychedelia, ethereal, ambient pop, math pop, j-pop,.opus	review	Jazz Fusion/0919 - 4h29m27s - [shoegaze, psychedelic rock - indie rock - shoegaze, dream pop, neo-psychedelia, ethereal, ambient pop, math pop, j-pop, - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Untitled', 26s wav; decodes, mean -16.2 dB, silent gaps>2s: 0; melody match not confirmed by ear
-0920 - 4h29m53s - [post-punk revival, j-rock, french pop, female vocalists] [LYRICS] 4.opus	pending		
+0920 - 4h29m53s - [post-punk revival, j-rock, french pop, female vocalists] [LYRICS] 4.opus	review	Jazz Fusion/0920 - 4h29m53s - [post-punk revival, j-rock, french pop, female vocalists] [LYRICS] 4 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'La Sagesse Fusion', 47s wav; decodes, mean -16.4 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0921 - 4h30m36s - [space rock revival] 2.opus	pending		
 0922 - 4h30m59s - [progressive country] 1.opus	pending		
 0923 - 4h31m41s - [shoegaze, psychedelic rock - indie rock - shoegaze, dream pop, neo-psychedelia, ethereal, ambient pop, math pop, j-pop,.opus	pending		
@@ -1017,8 +1017,8 @@ source	status	output	notes
 1016 - 5h03m28s - Mix 1.7.opus	pending		
 1017 - 5h03m45s - Courage_s Equation.opus	review	Jazz Fusion/1017 - 5h03m45s - Courage_s Equation - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Neon Fusion', 12s wav; decodes, mean -15.7 dB, silent gaps>2s: 0; melody match not confirmed by ear
 1018 - 5h03m58s - [jangle pop] 2.opus	review	Jazz Fusion/1018 - 5h03m58s - [jangle pop] 2 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Neon Fusion', 32s wav; decodes, mean -16.0 dB, silent gaps>2s: 0; melody match not confirmed by ear
-1019 - 5h04m30s - Boundless Freedom - just use femine part just left of half.opus	review	Jazz Fusion/1019 - 5h04m30s - Boundless Freedom - just use femine part just left of half - Jazz Fusion.wav	Flow Music Jazz Fusion take 'Untitled', 24s wav; decodes, mean -16.7 dB, silent gaps>2s: 0; melody match not confirmed by ear
-1020 - 5h04m50s - [jangle pop, j-pop, j-rock, swancore] 4.opus	pending		
+1019 - 5h04m30s - Boundless Freedom - just use femine part just left of half.opus	review	Jazz Fusion/1019 - 5h04m30s - Boundless Freedom - just use femine part just left of half - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Untitled', 24s wav; decodes, mean -16.7 dB, silent gaps>2s: 0; melody match not confirmed by ear
+1020 - 5h04m50s - [jangle pop, j-pop, j-rock, swancore] 4.opus	review	Jazz Fusion/1020 - 5h04m50s - [jangle pop, j-pop, j-rock, swancore] 4 - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Untitled', 15s wav; decodes, mean -16.1 dB, silent gaps>2s: 0; melody match not confirmed by ear
 1021 - 5h05m05s - Beyond the Horizon.opus	pending		
 1022 - 5h05m25s - [melodic death metal] 2 intro drum fill.opus	pending		
 1023 - 5h05m41s - Abstract Equations (1).2.opus	pending		
@@ -1117,8 +1117,8 @@ source	status	output	notes
 1116 - 6h06m13s - Eternal Balance.opus	pending		
 1117 - 6h06m35s - Ethereal Reflections.opus	review	Jazz Fusion/1117 - 6h06m35s - Ethereal Reflections - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Jazz Fusion Rework', 14s wav; decodes, mean -15.3 dB, silent gaps>2s: 0; melody match not confirmed by ear
 1118 - 6h06m48s - Transcendence of the Self.opus	review	Jazz Fusion/1118 - 6h06m48s - Transcendence of the Self - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Person Preserved', 29s wav; decodes, mean -15.5 dB, silent gaps>2s: 0; melody match not confirmed by ear
-1119 - 6h07m17s - Timeless Reflections.opus	pending		
-1120 - 6h07m48s - In the Depths of Stillness.opus	pending		
+1119 - 6h07m17s - Timeless Reflections.opus	review	Jazz Fusion/1119 - 6h07m17s - Timeless Reflections - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Blissful Fusion', 32s wav; decodes, mean -15.4 dB, silent gaps>2s: 0; melody match not confirmed by ear
+1120 - 6h07m48s - In the Depths of Stillness.opus	review	Jazz Fusion/1120 - 6h07m48s - In the Depths of Stillness - Jazz Fusion.opus	Flow Music Jazz Fusion take 'Midnight Fusion', 32s wav; decodes, mean -15.5 dB, silent gaps>2s: 0; melody match not confirmed by ear
 1121 - 6h08m20s - Whispers of Obscurity (1).opus	pending		
 1122 - 6h08m46s - Eternal Illusions.opus	pending		
 1123 - 6h09m14s - Essence of the Infinite.opus	pending		

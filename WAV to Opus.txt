@@ -1,0 +1,27 @@
+WAV to Opus for 48 kHz stereo arrangements
+
+Run these commands in the arrangement folder. Replace the example filename
+with the actual WAV name. The title keeps the song and arrangement but
+drops the leading track number and timestamp.
+
+wav="0020 - 0h04m01s - Song Name - Jazz Fusion.wav"
+opus="${wav%.wav}.opus"
+title=$(printf '%s' "${wav%.wav}" | sed -E 's/^[0-9]+ - [0-9]+h[0-9]+m[0-9]+s - //')
+ffmpeg -n -xerror -i "$wav" -map 0:a:0 -map_metadata 0 -metadata title="$title" \
+  -c:a libopus -b:a 128k -vbr on -compression_level 10 "$opus"
+
+This uses 128 kbps variable bitrate and maximum encoder complexity.
+It skips cover art, keeps audio levels unchanged and refuses to overwrite.
+Opus is lossy. Always start from the original WAV.
+
+Check the title, 48000 Hz sample rate and two channels, then compare the
+two decoded byte counts. Equal counts mean equal sample counts here.
+
+ffprobe -v error -show_entries stream=sample_rate,channels:stream_tags=title "$opus"
+for file in "$wav" "$opus"; do
+  ffmpeg -v error -xerror -i "$file" -map 0:a:0 -f s16le - | wc -c
+done
+
+Only after a successful encode and error-free checks with matching nonzero
+counts, move the WAV to WAV Originals - To Trash/<arrangement folder>/
+in the repo. Change the matching output path in docs/worker-*.tsv to .opus.
