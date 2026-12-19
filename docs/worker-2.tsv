@@ -1,18 +1,18 @@
 source	status	output	notes
 001_02 - Falas Îdh.opus	blocked		vocals
-001_05 - Pith Niben.opus	pending		
-001_08 - Celeb Anor.opus	pending		
-001_11 - Belegroch Angren.opus	pending		
-001_14 - Galadh Istas.opus	pending		
-001_17 - Nauth Cuil.opus	pending		
-001_20 - Amrûn Echui.opus	pending		
-001_22 - Rastad.opus	pending		
-001_25 - Gorf Beleg.opus	pending		
-001_28 - Redhi Gwaew.opus	pending		
-002_02 - Cenedril Delu.opus	pending		
-002_05 - Avo Dîn.opus	pending		
-002_08 - Elenath Hîdh.opus	pending		
-002_11 - Lhoss Thôn.opus	pending		
+001_05 - Pith Niben.opus	review	Fingerstyle Guitar/001_05 - Pith Niben - Fingerstyle Acoustic Guitar.mp3	AI Studio Lyria 4 take 'Anime Theme', 35s mp3; decodes, mean -16.4 dB, silent gaps>2s: 0; melody match not confirmed by ear
+001_08 - Celeb Anor.opus	blocked		vocals: AI Studio Lyria 4 refused (uploads with vocals not allowed); Flow not tried
+001_11 - Belegroch Angren.opus	rejected		take deleted by Steven after review 2026-12-18
+001_14 - Galadh Istas.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy); Lyria 4 hit daily quota, retry there
+001_17 - Nauth Cuil.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+001_20 - Amrûn Echui.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+001_22 - Rastad.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+001_25 - Gorf Beleg.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+001_28 - Redhi Gwaew.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+002_02 - Cenedril Delu.opus	blocked		Flow Music refused upload, also as metadata-free 320k MP3: might violate prohibited use policy
+002_05 - Avo Dîn.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+002_08 - Elenath Hîdh.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+002_11 - Lhoss Thôn.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
 002_14 - Dolen Angol.opus	pending		
 002_17 - Delu Dîn.opus	pending		
 002_20 - Orthor Im.opus	pending		

@@ -1,17 +1,17 @@
 source	status	output	notes
 001_03 - Beleth Mîl.opus	complete	Fingerstyle Guitar/001_03 - Beleth Mîl - Fingerstyle Acoustic Guitar.mp3	
-001_06 - Calu Dolen.opus	pending		
-001_09 - Tírad Rond.opus	pending		
-001_12 - Nath Aglar.opus	pending		
-001_15 - Gwest Tirn.opus	pending		
-001_18 - Rim Ithil.opus	pending		
-001_21 - Tess Menel - old.opus	pending		
-001_23 - Lant Laur.opus	pending		
-001_26 - Cuil Tôl.opus	pending		
-001_29 - Ruin Gûr.opus	pending		
-002_03 - Gûl Pân.opus	pending		
-002_06 - Brennil!.opus	pending		
-002_09 - Shî Shî.opus	pending		
+001_06 - Calu Dolen.opus	pending		AI Studio refused 2026-12-18 but message not captured (vocals or quota); Flow refused upload; retry
+001_09 - Tírad Rond.opus	review	Fingerstyle Guitar/001_09 - Tírad Rond - Fingerstyle Acoustic Guitar.mp3	AI Studio Lyria 4 take 'Virtuosic Acoustic', 21.4s mp3 48kHz; decodes, mean -16 dB; melody match not confirmed by ear
+001_12 - Nath Aglar.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy); Lyria 4 hit daily quota, retry there
+001_15 - Gwest Tirn.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy); Lyria 4 hit daily quota, retry there
+001_18 - Rim Ithil.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+001_21 - Tess Menel - old.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+001_23 - Lant Laur.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+001_26 - Cuil Tôl.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+001_29 - Ruin Gûr.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+002_03 - Gûl Pân.opus	blocked		Flow Music refused upload, also as metadata-free 320k MP3: might violate prohibited use policy
+002_06 - Brennil!.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
+002_09 - Shî Shî.opus	blocked		Flow Music refused upload 2026-12-18 (might violate prohibited use policy)
 002_12 - Can-o Gell!.opus	pending		
 002_15 - Nauth Siniath Edraith.opus	pending		
 002_18 - Yrch Dangen.opus	pending		
