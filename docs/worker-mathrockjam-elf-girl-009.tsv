@@ -39,7 +39,7 @@ source	status	output	notes
 0038 - 0h10m02s - Eastern Echoes.opus	review	Math Rock/new/0038 - 0h10m02s - Eastern Echoes - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Jam', 116s wav (converted to opus); decodes, mean -16.4 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0039 - 0h10m16s - Mix 1.opus	review	Math Rock/new/0039 - 0h10m16s - Mix 1 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Odyssey', 118s wav (converted to opus); decodes, mean -15.9 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0040 - 0h10m30s - Rhythms of the Universe.opus	review	Math Rock/new/0040 - 0h10m30s - Rhythms of the Universe - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Jam', 118s wav (converted to opus); decodes, mean -15.3 dB, silent gaps>2s: 1; melody match not confirmed by ear
-0041 - 0h10m45s - [carnatic classical music] 1.opus	pending		
+0041 - 0h10m45s - [carnatic classical music] 1.opus	review	Math Rock/new/0041 - 0h10m45s - [carnatic classical music] 1 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Fractal Raga', 119s wav (converted to opus); decodes, mean -15.8 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0042 - 0h11m00s - Whispers of the Ancients (3).opus	pending		
 0043 - 0h11m18s - Whispers of the Ancients (2).opus	pending		
 0044 - 0h11m36s - Rhythms of the Mind.opus	pending		
@@ -133,7 +133,7 @@ source	status	output	notes
 0132 - 0h39m29s - Whispers of the Cosmos.opus	pending		
 0133 - 0h39m52s - Whispers of the Void.opus	pending		
 0134 - 0h40m23s - Eternal Consciousness.opus	review	Math Rock/new/0134 - 0h40m23s - Eternal Consciousness - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Tapped Horizons', 119s wav (converted to opus); decodes, mean -15.1 dB, silent gaps>2s: 1; melody match not confirmed by ear
-0135 - 0h40m49s - Shadows of Expectation.opus	review	Math Rock/new/0135 - 0h40m49s - Shadows of Expectation - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Fractured Metrics', 119s wav (converted to opus); decodes, mean -15.4 dB, silent gaps>2s: 0; melody match not confirmed by ear
+0135 - 0h40m49s - Shadows of Expectation.opus	rejected		take deleted by Steven after review 2026-12-19
 0136 - 0h41m22s - [progressive psytrance] 13.opus	review	Math Rock/new/0136 - 0h41m22s - [progressive psytrance] 13 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Odyssey', 119s wav (converted to opus); decodes, mean -15.1 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0137 - 0h41m52s - [remix] [psytrance].opus	review	Math Rock/new/0137 - 0h41m52s - [remix] [psytrance] - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Polyhedra', 120s wav (converted to opus); decodes, mean -15.5 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0138 - 0h42m22s - Echoes of Flight.opus	review	Math Rock/new/0138 - 0h42m22s - Echoes of Flight - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Complex Rhythms', 119s wav (converted to opus); decodes, mean -15.4 dB, silent gaps>2s: 1; melody match not confirmed by ear
@@ -239,7 +239,7 @@ source	status	output	notes
 0238 - 1h22m21s - [synthwave, future bass, pystrance, electro swing, vaporwave, j-pop, math rock, canadian post-hardcore, female choir, ps.opus	review	Math Rock/new/0238 - 1h22m21s - [synthwave, future bass, pystrance, electro swing, vaporwave, j-pop, math rock, canadian post-hardcore, female choir, ps - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Tapped Dimensions', 119s wav (converted to opus); decodes, mean -15.6 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0239 - 1h22m29s - Rhythm of the Streets.opus	review	Math Rock/new/0239 - 1h22m29s - Rhythm of the Streets - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Odyssey', 119s wav (converted to opus); decodes, mean -15.4 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0240 - 1h22m35s - Ethereal Journey.opus	review	Math Rock/new/0240 - 1h22m35s - Ethereal Journey - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Jam', 117s wav (converted to opus); decodes, mean -15.9 dB, silent gaps>2s: 0; melody match not confirmed by ear
-0241 - 1h22m42s - spread out ambient riff.opus	pending		
+0241 - 1h22m42s - spread out ambient riff.opus	review	Math Rock/new/0241 - 1h22m42s - spread out ambient riff - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Tapped Dimensions', 119s wav (converted to opus); decodes, mean -15.6 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0242 - 1h22m49s - [glass harmonica] 1 (ignored _glass_).opus	pending		
 0243 - 1h22m57s - Echoes of the Unseen (1) just end.opus	pending		
 0244 - 1h23m06s - [corsican polyphony] Echoes of the Island 2.opus	pending		
@@ -339,7 +339,7 @@ source	status	output	notes
 0338 - 1h56m05s - [swancore, choral symphony, canadian post-hardcore, kawaii, idol pop vocals,idol kayō, Kayōkyoku] 2.opus	blocked		Flow Music refused upload (math rock jam run): This track's lyrics may contain copyrighted content and cannot be uploaded.
 0339 - 1h57m58s - Forest Songstress Anthem.opus	review	Math Rock/new/0339 - 1h57m58s - Forest Songstress Anthem - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Jam', 116s wav (converted to opus); decodes, mean -16.2 dB, silent gaps>2s: 2; melody match not confirmed by ear
 0340 - 1h58m55s - Adel i Fanui.opus	pending		
-0341 - 1h59m52s - Luminous Love ext v2.2.2.1.1.1.1.2.2.1.1.1-256-kbps.opus	pending		
+0341 - 1h59m52s - Luminous Love ext v2.2.2.1.1.1.1.2.2.1.1.1-256-kbps.opus	review	Math Rock/new/0341 - 1h59m52s - Luminous Love ext v2.2.2.1.1.1.1.2.2.1.1.1-256-kbps - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Prism Drift', 118s wav (converted to opus); decodes, mean -15.6 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0342 - 2h03m23s - [french hip hop, french electro, french pop, french house] 11 just intro voice yell.opus	pending		
 0343 - 2h03m29s - Luminous Love ext v2.2.2.1.1.1.1.2.2.1.1.1-256-kbps.opus	pending		
 0344 - 2h03m35s - [sampling] 1.opus	pending		
@@ -439,7 +439,7 @@ source	status	output	notes
 0438 - 2h26m43s - Illuminated Horizons.1.opus	review	Math Rock/new/0438 - 2h26m43s - Illuminated Horizons.1 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Jam', 120s wav (converted to opus); decodes, mean -15.4 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0439 - 2h26m53s - Rhythmic Awakening.1.opus	review	Math Rock/new/0439 - 2h26m53s - Rhythmic Awakening.1 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Polyrhythmic Pulse', 118s wav (converted to opus); decodes, mean -15.8 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0440 - 2h27m03s - [ambient techno] 7.1.opus	review	Math Rock/new/0440 - 2h27m03s - [ambient techno] 7.1 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Circuit Math', 119s wav (converted to opus); decodes, mean -15.2 dB, silent gaps>2s: 0; melody match not confirmed by ear
-0441 - 2h27m14s - [french electro] 1.1.opus	pending		
+0441 - 2h27m14s - [french electro] 1.1.opus	review	Math Rock/new/0441 - 2h27m14s - [french electro] 1.1 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Tapped Dimensions', 119s wav (converted to opus); decodes, mean -15.8 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0442 - 2h27m23s - Eternal Vortex.1.opus	pending		
 0443 - 2h27m33s - Eternal Waves.1.opus	pending		
 0444 - 2h27m42s - [synthwave] 1 [snag solo beginning at end].1.opus	pending		
@@ -539,7 +539,7 @@ source	status	output	notes
 0538 - 2h52m15s - Dreamscape Horizon.opus	review	Math Rock/new/0538 - 2h52m15s - Dreamscape Horizon - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Odyssey', 117s wav (converted to opus); decodes, mean -15.3 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0539 - 2h52m28s - [synthwave - electro] 2.opus	review	Math Rock/new/0539 - 2h52m28s - [synthwave - electro] 2 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Neon Geometry', 120s wav (converted to opus); decodes, mean -15.7 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0540 - 2h52m49s - [french house, french pop, electro swing, future bass, synthwave] 15.opus	review	Math Rock/new/0540 - 2h52m49s - [french house, french pop, electro swing, future bass, synthwave] 15 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Jam', 120s wav (converted to opus); decodes, mean -15.9 dB, silent gaps>2s: 1; melody match not confirmed by ear
-0541 - 2h53m06s - [virtuosic synth player] 2 - fun, worth doing something with.opus	pending		
+0541 - 2h53m06s - [virtuosic synth player] 2 - fun, worth doing something with.opus	review	Math Rock/new/0541 - 2h53m06s - [virtuosic synth player] 2 - fun, worth doing something with - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Jam', 117s wav (converted to opus); decodes, mean -16.0 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0542 - 2h53m21s - Echoes of Harmony.opus	pending		
 0543 - 2h53m36s - [future bass] 1.opus	pending		
 0544 - 2h53m48s - [vaporwave, psytrance, canadian post-hardcore, ethereal, celtic fusion] 4.opus	pending		
@@ -639,7 +639,7 @@ source	status	output	notes
 0638 - 3h21m10s - [vaporwave, slushwave, j-rock, j-pop, jpop-j-pop, anime, japanese, asian rock, kayōkyoku, idol kayō, neo-psychedelia, ma.opus	pending		
 0639 - 3h21m20s - Fractal Dreams copy.opus	review	Math Rock/new/0639 - 3h21m20s - Fractal Dreams copy - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Jam', 119s wav (converted to opus); decodes, mean -15.8 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0640 - 3h21m26s - Echoes of Youth.1.opus	blocked		Flow Music refused upload (math rock jam run): This track appears to contain minor vocals and cannot be uploaded.
-0641 - 3h21m33s - Whispers of the Highlands.opus	pending		
+0641 - 3h21m33s - Whispers of the Highlands.opus	review	Math Rock/new/0641 - 3h21m33s - Whispers of the Highlands - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Angular Motion', 117s wav (converted to opus); decodes, mean -16.1 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0642 - 3h21m40s - Echoes of Rebirth.opus	pending		
 0643 - 3h21m48s - Gentle Waves.opus	pending		
 0644 - 3h21m57s - Cosmic Reopening.opus	pending		
@@ -739,7 +739,7 @@ source	status	output	notes
 0738 - 3h36m18s - mid j-rock chords.opus	review	Math Rock/new/0738 - 3h36m18s - mid j-rock chords - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Logic', 119s wav (converted to opus); decodes, mean -15.9 dB, silent gaps>2s: 2; melody match not confirmed by ear
 0739 - 3h36m29s - [canadian post-hardcore, melodic hardcore, j-rock, j-pop, math rock, math pop, french pop, new age pop, psychedelic pop,.opus	blocked		Flow Music refused upload (math rock jam run): This track appears to contain minor vocals and cannot be uploaded.
 0740 - 3h36m39s - super groovy math rock 1.opus	review	Math Rock/new/0740 - 3h36m39s - super groovy math rock 1 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Math Odyssey', 120s wav (converted to opus); decodes, mean -15.9 dB, silent gaps>2s: 0; melody match not confirmed by ear
-0741 - 3h36m50s - math rock nice foundation.opus	pending		
+0741 - 3h36m50s - math rock nice foundation.opus	review	Math Rock/new/0741 - 3h36m50s - math rock nice foundation - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Fractured Math', 120s wav (converted to opus); decodes, mean -16.3 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0742 - 3h37m00s - khruangbin style math rock.opus	pending		
 0743 - 3h37m10s - [j-pop, j-rock, british invasion, british psychedelia, 1950s, 1960s, surf rock] [PS 70_] [LS 20_] [I] 14 1.opus	pending		
 0744 - 3h37m25s - math rock nice off kilter groove beat.opus	pending		
@@ -839,7 +839,7 @@ source	status	output	notes
 0838 - 3h59m48s - [1970s progressive rock] 12 really nice psychedelic part halfway in.opus	review	Math Rock/new/0838 - 3h59m48s - [1970s progressive rock] 12 really nice psychedelic part halfway in - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Fractal Drift', 117s wav (converted to opus); decodes, mean -15.7 dB, silent gaps>2s: 0; melody match not confirmed by ear
 0839 - 4h00m04s - [1970s progressive rock, symphonic rock, synth-pop, synth pop, dance-pop] 2.opus	review	Math Rock/new/0839 - 4h00m04s - [1970s progressive rock, symphonic rock, synth-pop, synth pop, dance-pop] 2 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Fractal Grid', 117s wav (converted to opus); decodes, mean -16.3 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0840 - 4h00m24s - [psytrance, neo-psychedelia, canadian post-hardcore] 5.opus	review	Math Rock/new/0840 - 4h00m24s - [psytrance, neo-psychedelia, canadian post-hardcore] 5 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Tapped Dimensions', 118s wav (converted to opus); decodes, mean -15.8 dB, silent gaps>2s: 1; melody match not confirmed by ear
-0841 - 4h00m41s - [psytrance, neo-psychedelia, canadian post-hardcore] 11.1.opus	pending		
+0841 - 4h00m41s - [psytrance, neo-psychedelia, canadian post-hardcore] 11.1.opus	review	Math Rock/new/0841 - 4h00m41s - [psytrance, neo-psychedelia, canadian post-hardcore] 11.1 - Math Rock Jam.opus	Flow Music Math Rock Jam take 'Prism Drift', 117s wav (converted to opus); decodes, mean -16.1 dB, silent gaps>2s: 1; melody match not confirmed by ear
 0842 - 4h01m03s - [psytrance, neo-psychedelia, canadian post-hardcore] 11.opus	pending		
 0843 - 4h01m18s - [progressive rock-aor classic rock] 3.opus	pending		
 0844 - 4h01m48s - [progressive rock, math rock, metalcore, hypnotic, rock, djent, electronic, rhythmic, energetic, dance-pop, uncommon tim.opus	pending		
